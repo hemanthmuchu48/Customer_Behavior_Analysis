@@ -193,5 +193,5 @@ It helped strengthen practical skills in:
 Hemanth Muchu
 Artificial Intelligence & Machine Learning Student
 
-LinkedIn: [www.linkedin.com/in/hemanthmuchu48](http://www.linkedin.com/in/hemanthmuchu48)
+LinkedIn: www.linkedin.com/in/hemanth-muchu-48lu
 GitHub: https://github.com/hemanthmuchu48
